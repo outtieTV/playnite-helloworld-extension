@@ -1,0 +1,6 @@
+Id: outtietv.helloworldplugin
+Name: helloworld
+Author: outtietv
+Version: 1.0
+Module: HelloWorld.psm1
+Type: Script
